@@ -1,14 +1,13 @@
-#pogi ako
-#password
+#basic if else program
 
-a = input("Enter your username: ")
-b = input("Enter your password: ")
+username = "vinskiee101"
+password = "maboivinskie"
 
-account_name = "lourenz123"
-password = "pogiko1"
+u = input("Input USERNAME ---> ")
+p = input("Input PASSWORD ---> ")
 
-if a == account_name and b == password :
-    print("Account found")
+if u == username or p == password :
+        print("username and password correct")
 
 else:
-    print("Account not found, try again")
+        print("access denied")
