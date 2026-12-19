@@ -1,31 +1,22 @@
-#multiple elif conditions
+#multiple if and elif conditions
 
-name = input("Enter your name --> ")
-age = int(input("Enter your age --> "))
+name = input("Please input your name --->")
+age = int(input("Please input your age --->"))
 
 if age >= 0 and age <= 5 :
-  print("Is an infant")
+            print("That age is considered as INFANT")
 
 elif age >= 6 and age <= 12 :
-  print("Bro is an ipadkid")
+            print("That age is considered as a KID")
 
 elif age >= 13 and age <= 15 :
-  print("Bro is a teen")
+            print("That age is considered as a PRE TEEN")
 
 elif age >= 16 and age <= 19 :
-  print("touch some grass bro")
+            print("That age is considered as a TEENAGER")
 
-elif age >= 20 and age <= 29 :
-  print("Go get a job")
+elif age >= 20 and age <= 21 :
+            print("That age is considered as a EARLY ADULTHOOD")
 
-elif age >= 30 and age <= 50 :
-  print("Is a senior")
-
-elif age >= 51 and age <= 99 :
-  print("Is bro the goat?")
-
-elif age >= 100 and age <= 200 :
-  print("Ayo get some rest gang")
-
-else: 
-  print("Bro broke the world record")
+elif age >= 22 and age <= 25 :
+            print("AGE INVALID")
